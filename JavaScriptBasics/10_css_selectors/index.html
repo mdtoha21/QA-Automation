@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selectors Practice Page</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 20px; }
+    .error   { color: red; }
+    .success { color: green; }
+    .card    { border: 1px solid #ccc; padding: 16px; margin: 10px 0; border-radius: 6px; }
+  </style>
+</head>
+<body>
+
+  <h1>Login Page</h1>
+
+  <!-- LOGIN FORM -->
+  <form id="login-form">
+    <input type="text"     id="username"  placeholder="Enter username" />
+    <input type="password" id="password"  placeholder="Enter password" />
+    <button type="submit"  id="login-btn" class="btn btn-primary">Login</button>
+  </form>
+
+  <!-- MESSAGES -->
+  <p class="error"   id="error-msg">Invalid credentials</p>
+  <p class="success" id="success-msg">Login successful!</p>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="/home"     class="nav-link">Home</a>
+    <a href="/about"    class="nav-link">About</a>
+    <a href="/contact"  class="nav-link">Contact</a>
+  </nav>
+
+  <!-- TEST RESULTS TABLE -->
+  <h2>Test Results</h2>
+  <table id="results-table">
+    <thead>
+      <tr>
+        <th>Test Name</th>
+        <th>Status</th>
+        <th>Duration</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="row-pass">
+        <td>Login Test</td>
+        <td class="status">passed</td>
+        <td>1200ms</td>
+      </tr>
+      <tr class="row-fail">
+        <td>Signup Test</td>
+        <td class="status">failed</td>
+        <td>3400ms</td>
+      </tr>
+      <tr class="row-pass">
+        <td>Search Test</td>
+        <td class="status">passed</td>
+        <td>800ms</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- CARDS -->
+  <h2>Test Suites</h2>
+  <div id="suites-container">
+    <div class="card" data-suite="smoke">
+      <h3>Smoke Tests</h3>
+      <p>Quick sanity checks</p>
+      <button class="run-btn" data-testid="run-smoke">Run Suite</button>
+    </div>
+    <div class="card" data-suite="regression">
+      <h3>Regression Tests</h3>
+      <p>Full regression coverage</p>
+      <button class="run-btn" data-testid="run-regression">Run Suite</button>
+    </div>
+  </div>
+
+  <!-- CHECKBOX & DROPDOWN -->
+  <h2>Settings</h2>
+  <input type="checkbox" id="headless-mode" name="headless" />
+  <label for="headless-mode">Run in headless mode</label>
+
+  <select id="browser-select" name="browser">
+    <option value="chromium">Chromium</option>
+    <option value="firefox">Firefox</option>
+    <option value="webkit">WebKit</option>
+  </select>
+
+</body>
+</html>
